@@ -55,3 +55,5 @@ The update script fetches the release version and per-platform SHA256 hashes fro
 # Update to a specific version
 ./scripts/update.sh 0.680.0
 ```
+
+A scheduled GitHub Actions workflow ([`.github/workflows/update.yml`](.github/workflows/update.yml)) also checks for new releases weekly (Mondays at 06:00 UTC) and can be triggered manually via `workflow_dispatch`.

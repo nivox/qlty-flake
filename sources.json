@@ -1,21 +1,21 @@
 {
-  "version": "0.680.0",
+  "version": "0.681.0",
   "platforms": {
     "x86_64-linux": {
-      "url": "https://github.com/qltysh/qlty/releases/download/v0.680.0/qlty-x86_64-unknown-linux-musl.tar.xz",
-      "hash": "sha256-fj83Hp1aKnKz7auScnYIO9AKdE+z8KynD+VZpwTDye4="
+      "url": "https://github.com/qltysh/qlty/releases/download/v0.681.0/qlty-x86_64-unknown-linux-musl.tar.xz",
+      "hash": "sha256-FzXFcnSimPCq97D+a+fWaSp5c+Ga4esJlIgasYi2Wfs="
     },
     "aarch64-linux": {
-      "url": "https://github.com/qltysh/qlty/releases/download/v0.680.0/qlty-aarch64-unknown-linux-musl.tar.xz",
-      "hash": "sha256-UZhb7eCNMnr0hhz+vpaqRymWmr0qL3dR2SPrLBkMq3A="
+      "url": "https://github.com/qltysh/qlty/releases/download/v0.681.0/qlty-aarch64-unknown-linux-musl.tar.xz",
+      "hash": "sha256-hd2uKmUjGzwxzf11P6AlQy6IwgMTZF4zByjWKsppVUI="
     },
     "x86_64-darwin": {
-      "url": "https://github.com/qltysh/qlty/releases/download/v0.680.0/qlty-x86_64-apple-darwin.tar.xz",
-      "hash": "sha256-dqST/ezXimZVvoDSIdcvDgIl9SHRAkvgujuraUzJhew="
+      "url": "https://github.com/qltysh/qlty/releases/download/v0.681.0/qlty-x86_64-apple-darwin.tar.xz",
+      "hash": "sha256-PH1ojMEXeY90Nd1Po4abNAFDjMuHFz2IC79zuX0hLYM="
     },
     "aarch64-darwin": {
-      "url": "https://github.com/qltysh/qlty/releases/download/v0.680.0/qlty-aarch64-apple-darwin.tar.xz",
-      "hash": "sha256-bNPRlvdH1rTb0C2KXBnzvgToyhzLFRpriRL+r1DJ0ts="
+      "url": "https://github.com/qltysh/qlty/releases/download/v0.681.0/qlty-aarch64-apple-darwin.tar.xz",
+      "hash": "sha256-EeR/FerxtODFadphCZRXu44I0GpMxSos+PC0OB6GGUY="
     }
   }
 }
